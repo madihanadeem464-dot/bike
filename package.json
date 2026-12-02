@@ -1,0 +1,20 @@
+{
+  "name": "honda-125-bike-lights-store",
+  "version": "1.0.0",
+  "description": "Official online store for Honda CG 125 & CD 70 Bike Lights - Yadgar & HWN Original Parts by Muhammad Nadeem",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "honda-125",
+    "cd-70",
+    "yadgar-lights",
+    "hwn-parts",
+    "bike-lights-pakistan",
+    "ecommerce"
+  ],
+  "author": "Muhammad Nadeem",
+  "license": "MIT"
+}
